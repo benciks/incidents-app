@@ -3,14 +3,14 @@
   "version": "1.0.0",
   "dependencies": {
     "@sap/cds": ">=8",
-    "express": "^4",
-    "@ux-ai/cap-reuse": "*"
+    "@ux-ai/cap-reuse": "^0.0.1-alpha",
+    "express": "^4"
   },
   "devDependencies": {
-    "@cap-js/cds-test": "*",
-    "@cap-js/audit-logging": ">=0.8.3",
-    "@cap-js/change-tracking": "^1.0.6",
     "@cap-js/attachments": "^2",
+    "@cap-js/audit-logging": ">=0.8.3",
+    "@cap-js/cds-test": "*",
+    "@cap-js/change-tracking": "^1.0.6",
     "@cap-js/sqlite": ">=1",
     "concurrently": "^9.1.2"
   },
@@ -28,9 +28,6 @@
   },
   "sapux": [
     "app/incidents"
-  ],
-  "workspaces": [
-    "cap-reuse"
   ],
   "private": true
 }
